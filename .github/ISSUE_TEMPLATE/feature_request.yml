@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new constraint, API, binding or optimisation
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What real problem are you trying to solve?
+      description: Concrete use case (playlist, trial order, game pacing, …) helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed behaviour / API
+  - type: checkboxes
+    id: invariants
+    attributes:
+      label: Invariants
+      options:
+        - label: I understand weights must remain exact integers and every implementation must stay cross-checked
+          required: true

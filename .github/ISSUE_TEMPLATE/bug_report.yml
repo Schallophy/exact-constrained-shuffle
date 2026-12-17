@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a wrong count, a biased/uniformity problem, or a crash
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping! Counts and weights are exact integers — please include them verbatim.
+  - type: input
+    id: language
+    attributes:
+      label: Implementation
+      placeholder: Python / Go / C++ / C
+    validations:
+      required: true
+  - type: input
+    id: counts
+    attributes:
+      label: counts, caps, previous, previous_run
+      placeholder: counts=6,6,6,6,6 caps=1,1,1,1,1 previous=0 previous_run=1
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened vs what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: CLI command or short snippet (include seed / rank / weights)
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OS, compiler/runtime version, commit

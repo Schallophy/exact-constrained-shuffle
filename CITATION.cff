@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use Exact Constrained Shuffle in academic work, please cite it using these metadata."
+title: "Exact Constrained Shuffle (ECS): exact uniform sampling of run-capped multiset permutations"
+type: software
+authors:
+  - name: "Schallophy"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/Schallophy/exact-constrained-shuffle"
+url: "https://github.com/Schallophy/exact-constrained-shuffle"
+keywords:
+  - shuffle
+  - constrained shuffle
+  - uniform sampling
+  - Smirnov words
+  - multiset permutations
+  - constrained randomization
+  - playlist shuffle
+  - experimental design
+  - stimulus ordering
+  - combinatorial generation
+  - exact sampling
+abstract: >-
+  Exact Constrained Shuffle (ECS) samples uniformly at random from all permutations of a
+  multiset in which no category repeats adjacently (or repeats at most r_i times in a row).
+  It combines classical Smirnov-word / Simon Newcomb enumeration with a block-polynomial
+  completion oracle, per-category conditional weights, and incremental exact polynomial
+  division. Reference implementations are provided in Python, Go, C++20 and C11.

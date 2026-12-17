@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exact-constrained-shuffle"
+version = "0.1.0"
+description = "Exact uniform shuffle without repeats: sample uniformly from run-capped permutations (playlists, experiment trials, A/B orders)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Schallophy" }]
+keywords = [
+  "shuffle", "constrained-shuffle", "uniform-sampling", "playlist", "no-repeat",
+  "smirnov-words", "multiset-permutations", "experimental-design", "stimulus-order",
+  "randomization", "combinatorics", "exact-sampling",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Schallophy/exact-constrained-shuffle"
+Repository = "https://github.com/Schallophy/exact-constrained-shuffle"
+
+[tool.setuptools]
+py-modules = ["ecs"]

@@ -1,0 +1,27 @@
+# build outputs
+c/ecs
+c/ecs_test
+c/ecsbench
+c/bigint_test
+c/*.o
+cpp/ecs
+cpp/ecs_test
+cpp/ecsbench
+cpp/bigint_test
+cpp/*.o
+go/ecs
+go/ecsbench
+*.exe
+*.dSYM/
+*.out
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+# editors / os
+.DS_Store
+.idea/
+.vscode/

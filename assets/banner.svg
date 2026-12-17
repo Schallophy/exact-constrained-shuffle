@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Exact Constrained Shuffle: exact uniform sampling of permutations where neighbours never repeat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#101a30"/><stop offset="1" stop-color="#0d2233"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+  <g opacity="0.06" stroke="#93c5fd" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="360"/><line x1="40" y1="0" x2="40" y2="360"/><line x1="80" y1="0" x2="80" y2="360"/><line x1="120" y1="0" x2="120" y2="360"/><line x1="160" y1="0" x2="160" y2="360"/><line x1="200" y1="0" x2="200" y2="360"/><line x1="240" y1="0" x2="240" y2="360"/><line x1="280" y1="0" x2="280" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="360" y1="0" x2="360" y2="360"/><line x1="400" y1="0" x2="400" y2="360"/><line x1="440" y1="0" x2="440" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/><line x1="520" y1="0" x2="520" y2="360"/><line x1="560" y1="0" x2="560" y2="360"/><line x1="600" y1="0" x2="600" y2="360"/><line x1="640" y1="0" x2="640" y2="360"/><line x1="680" y1="0" x2="680" y2="360"/><line x1="720" y1="0" x2="720" y2="360"/><line x1="760" y1="0" x2="760" y2="360"/><line x1="800" y1="0" x2="800" y2="360"/><line x1="840" y1="0" x2="840" y2="360"/><line x1="880" y1="0" x2="880" y2="360"/><line x1="920" y1="0" x2="920" y2="360"/><line x1="960" y1="0" x2="960" y2="360"/><line x1="1000" y1="0" x2="1000" y2="360"/><line x1="1040" y1="0" x2="1040" y2="360"/><line x1="1080" y1="0" x2="1080" y2="360"/><line x1="1120" y1="0" x2="1120" y2="360"/><line x1="1160" y1="0" x2="1160" y2="360"/><line x1="1200" y1="0" x2="1200" y2="360"/><line x1="1240" y1="0" x2="1240" y2="360"/>
+    <line x1="0" y1="0" x2="1280" y2="0"/><line x1="0" y1="40" x2="1280" y2="40"/><line x1="0" y1="80" x2="1280" y2="80"/><line x1="0" y1="120" x2="1280" y2="120"/><line x1="0" y1="160" x2="1280" y2="160"/><line x1="0" y1="200" x2="1280" y2="200"/><line x1="0" y1="240" x2="1280" y2="240"/><line x1="0" y1="280" x2="1280" y2="280"/><line x1="0" y1="320" x2="1280" y2="320"/>
+  </g>
+  <rect x="56" y="48" width="292" height="30" rx="15" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="202" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#7dd3fc" letter-spacing="1.5">EXACT · UNIFORM · NO RETRIES</text>
+  <text x="56" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#f8fafc">Exact Constrained Shuffle</text>
+  <text x="58" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" fill="#cbd5e1">Shuffle without repeats — uniformly, exactly, every time.</text>
+  <text x="58" y="238" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#94a3b8">Playlists with no same artist twice · experiment trials with run caps · A/B orders · game content</text>
+  <rect x="56" y="270" width="820" height="42" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="74" y="297" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#a5f3fc">A(n) = ( Σ_J J! · [x^J] ∏_i T^(n_i, r_i)(x) ) / ∏_i n_i!</text>
+  <g transform="translate(900, 66) rotate(-6)">
+    <rect x="0" y="0" width="32" height="32" rx="8" fill="#60a5fa" opacity="0.95"/>
+<text x="16.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</text>
+<rect x="40" y="0" width="32" height="32" rx="8" fill="#f59e0b" opacity="0.95"/>
+<text x="56.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<rect x="80" y="0" width="32" height="32" rx="8" fill="#60a5fa" opacity="0.95"/>
+<text x="96.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</text>
+<rect x="120" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="136.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+<rect x="160" y="0" width="32" height="32" rx="8" fill="#f59e0b" opacity="0.95"/>
+<text x="176.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<rect x="200" y="0" width="32" height="32" rx="8" fill="#fb7185" opacity="0.95"/>
+<text x="216.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">3</text>
+<rect x="240" y="0" width="32" height="32" rx="8" fill="#60a5fa" opacity="0.95"/>
+<text x="256.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</text>
+<rect x="280" y="0" width="32" height="32" rx="8" fill="#a78bfa" opacity="0.95"/>
+<text x="296.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">4</text>
+<rect x="320" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="336.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+  </g>
+  <g transform="translate(930, 150) rotate(4)">
+    <rect x="0" y="0" width="32" height="32" rx="8" fill="#f59e0b" opacity="0.95"/>
+<text x="16.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<rect x="40" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="56.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+<rect x="80" y="0" width="32" height="32" rx="8" fill="#a78bfa" opacity="0.95"/>
+<text x="96.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">4</text>
+<rect x="120" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="136.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+<rect x="160" y="0" width="32" height="32" rx="8" fill="#60a5fa" opacity="0.95"/>
+<text x="176.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</text>
+<rect x="200" y="0" width="32" height="32" rx="8" fill="#fb7185" opacity="0.95"/>
+<text x="216.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">3</text>
+<rect x="240" y="0" width="32" height="32" rx="8" fill="#f59e0b" opacity="0.95"/>
+<text x="256.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<rect x="280" y="0" width="32" height="32" rx="8" fill="#fb7185" opacity="0.95"/>
+<text x="296.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">3</text>
+<rect x="320" y="0" width="32" height="32" rx="8" fill="#a78bfa" opacity="0.95"/>
+<text x="336.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">4</text>
+  </g>
+  <g transform="translate(880, 234) rotate(-3)">
+    <rect x="0" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="16.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+<rect x="40" y="0" width="32" height="32" rx="8" fill="#60a5fa" opacity="0.95"/>
+<text x="56.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</text>
+<rect x="80" y="0" width="32" height="32" rx="8" fill="#fb7185" opacity="0.95"/>
+<text x="96.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">3</text>
+<rect x="120" y="0" width="32" height="32" rx="8" fill="#f59e0b" opacity="0.95"/>
+<text x="136.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<rect x="160" y="0" width="32" height="32" rx="8" fill="#60a5fa" opacity="0.95"/>
+<text x="176.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</text>
+<rect x="200" y="0" width="32" height="32" rx="8" fill="#a78bfa" opacity="0.95"/>
+<text x="216.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">4</text>
+<rect x="240" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="256.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+<rect x="280" y="0" width="32" height="32" rx="8" fill="#a78bfa" opacity="0.95"/>
+<text x="296.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">4</text>
+<rect x="320" y="0" width="32" height="32" rx="8" fill="#f59e0b" opacity="0.95"/>
+<text x="336.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</text>
+<rect x="360" y="0" width="32" height="32" rx="8" fill="#34d399" opacity="0.95"/>
+<text x="376.0" y="21.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">2</text>
+  </g>
+  <text x="1224" y="336" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#64748b">Python · Go · C++ · C · zero-dependency BigInt</text>
+</svg>

@@ -1,0 +1,95 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests (exhaustive counts, weights, chi-square, unrank)
+        working-directory: python
+        run: python test_ecs.py
+
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+          cache: false
+      - name: Format, vet, test, build
+        working-directory: go
+        run: |
+          test -z "$(gofmt -l .)"
+          go vet ./...
+          go test ./...
+          go build -o ecs ./cmd/ecs
+          go build -o ecsbench ./cmd/ecsbench
+
+  c:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test C11
+        working-directory: c
+        run: |
+          make
+          ./ecs_test
+          ./bigint_test
+
+  cpp:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test C++20
+        working-directory: cpp
+        run: |
+          make
+          ./ecs_test
+          ./bigint_test
+
+  cross-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+          cache: false
+      - name: Build native binaries
+        run: |
+          (cd go && go build -o ecs ./cmd/ecs && go build -o ecsbench ./cmd/ecsbench)
+          (cd c && make ecs ecsbench)
+          (cd cpp && make ecs ecsbench)
+      - name: Differential tests vs the Python reference
+        run: |
+          (cd go && python3 difftest.py)
+          (cd c && python3 difftest.py)
+          (cd cpp && python3 difftest.py)
+      - name: Cross-checks between the native binaries
+        run: |
+          (cd cpp && python3 crosscheck.py)
+          (cd c && python3 crosscheck.py)
