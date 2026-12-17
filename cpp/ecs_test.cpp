@@ -2,6 +2,7 @@
 #include "ecs.hpp"
 #include <algorithm>
 #include <cmath>
+#include <functional>
 #include <cstdio>
 #include <cstdlib>
 #include <map>

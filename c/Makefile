@@ -7,7 +7,7 @@ ecs: main.c ecs.c ecs.h bigint.c bigint.h
 	$(CC) $(CFLAGS) -o $@ main.c ecs.c bigint.c
 
 ecs_test: ecs_test.c ecs.c ecs.h bigint.c bigint.h
-	$(CC) $(CFLAGS) -o $@ ecs_test.c ecs.c bigint.c
+	$(CC) $(CFLAGS) -o $@ ecs_test.c ecs.c bigint.c -lm
 
 ecsbench: ecsbench.c ecs.c ecs.h bigint.c bigint.h
 	$(CC) $(CFLAGS) -o $@ ecsbench.c ecs.c bigint.c
