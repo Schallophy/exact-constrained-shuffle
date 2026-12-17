@@ -1,7 +1,7 @@
 CC ?= cc
 CFLAGS ?= -O3 -std=c11 -Wall -Wextra -pedantic
 
-all: ecs ecs_test ecsbench
+all: ecs ecs_test ecsbench bigint_test
 
 ecs: main.c ecs.c ecs.h bigint.c bigint.h
 	$(CC) $(CFLAGS) -o $@ main.c ecs.c bigint.c
